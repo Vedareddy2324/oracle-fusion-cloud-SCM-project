@@ -1,0 +1,71 @@
+# Oracle Fusion SCM – Test Cases
+
+## 1. Objective
+
+The purpose of these test cases is to document the validation performed during the Oracle Fusion SCM Inventory Management capstone project.
+
+## 2. Inventory Management Test Cases
+
+| Test ID | Test Scenario | Expected Result | Validation |
+|---|---|---|---|
+| TC01 | Create Location | Location should be created successfully. | SCM06 Location created |
+| TC02 | Create Business Unit | Business Unit should be available for business transactions. | Configuration completed |
+| TC03 | Create Inventory Organization | Inventory Organization should be created and associated with the location. | Configuration completed |
+| TC04 | Create Subinventory | Subinventory should be available for inventory management. | 06SUB created |
+| TC05 | Create and enable Item | Item should be enabled and assigned to the Inventory Organization. | Item_Veda_06 configured |
+| TC06 | Miscellaneous Issue | Issue transaction should be submitted with the entered details. | Transaction submitted |
+| TC07 | Miscellaneous Receipt | Receipt should increase available inventory. | Receipt of 10 units for AS00104 verified |
+| TC08 | Inventory Reservation | Reservation should be created and verifiable. | Reservation for SB4751105 verified |
+| TC09 | Movement Request | Movement request should contain the required item, quantity, source and destination. | Request reviewed |
+| TC10 | Generate Pick Slip | Pick Slip should display movement and inventory details. | Pick Slip generated |
+
+## 3. Inventory Control and Planning Test Cases
+
+| Test ID | Test Scenario | Expected Result | Validation |
+|---|---|---|---|
+| TC11 | Create Material Status | Material Status should be available for assignment. | 06 Material Status created |
+| TC12 | Configure Transaction Restrictions | Allowed and disallowed transaction types should follow the configured status. | Configuration completed |
+| TC13 | Assign Material Status | Subinventory should have the configured Material Status. | Assignment completed |
+| TC14 | Attempt Restricted Transaction | A disallowed transaction should be restricted. | Restriction tested |
+| TC15 | Configure Min-Max Levels | Minimum and maximum inventory levels should be defined. | Levels configured |
+| TC16 | Run Min-Max Planning | Planning should execute at the subinventory level. | Planning run completed |
+| TC17 | Review Planning Results | Planning results and replenishment requirements should be available for review. | Results reviewed |
+
+## 4. OTBI Reporting and Dashboard Test Cases
+
+| Test ID | Test Scenario | Expected Result | Validation |
+|---|---|---|---|
+| TC18 | Create Sales Order Analysis | Analysis should display selected customer and order information. | Analysis created |
+| TC19 | Apply Selection Steps | Results should be restricted to selected Business Units and exclude customer apex. | Selection Steps configured |
+| TC20 | Configure Table Prompt | Status Code should be available as a Table Prompt. | Prompt configured |
+| TC21 | Calculate Average Order Value | Average Order Value should use the average function for the last 10 years. | Calculation configured |
+| TC22 | Configure High-Value Order Analysis | Analysis should include Open and Closed orders with amount greater than 100000. | Analysis created |
+| TC23 | Configure OTBI Agent | Agent should evaluate the Row Count condition greater than 0. | Condition configured |
+| TC24 | Schedule OTBI Agent | Agent should be scheduled weekly on Friday. | Schedule configured |
+| TC25 | Generate PDF Email Alert | Alert email should generate a PDF. | PDF email generated |
+| TC26 | Configure Dashboard Graph | Dashboard should display the configured bar graph. | Graph created |
+| TC27 | Configure Master-Detail Interaction | Selecting Status Code should support the configured interaction. | Interaction configured |
+| TC28 | Export Dashboard | Dashboard should be exportable in PDF format. | PDF exported |
+
+## 5. Application Composer Test Cases
+
+| Test ID | Test Scenario | Expected Result | Validation |
+|---|---|---|---|
+| TC29 | Create Fixed Choice Lists | Business Unit, Department and Location choices should be available. | Choice lists created |
+| TC30 | Configure Dependent Choice Lists | Department choices should depend on Business Unit selection. | Dependency configured |
+| TC31 | Configure Department-Location Dependency | Location choices should depend on Department selection. | Dependency configured |
+| TC32 | Validate Choice Lists | Configured choices should be validated from Product Management. | Validation performed |
+| TC33 | Configure Dynamic Link | Starting Location, Ending Location and Map Route should be displayed on Quality Issue. | Fields configured |
+| TC34 | Test Dynamic Link | Pleasanton and Rocklin should be selectable as the starting and ending locations. | Selection tested |
+| TC35 | Create Custom Call Log | Call Log object and required fields should be available. | Object and fields created |
+| TC36 | Configure Call Log Permissions | Data Steward Manager should have the configured permissions. | Permissions configured |
+| TC37 | Test Call Log | Call Type and Call Notes should be entered and saved. | Test performed |
+| TC38 | Test Groovy Automation | Create Call Log action should invoke the configured object function. | Action tested |
+| TC39 | Verify Automatic Call Log Creation | New Call Log should appear in the Call Logs workspace. | Log created and title verified |
+
+## 6. Test Summary
+
+The capstone documentation records configuration and validation activities across inventory management, inventory control, planning, OTBI reporting, dashboards, and Application Composer.
+
+**Important:** These test cases document the scenarios and validations described in the capstone. They are not a formal independent QA execution report. Add actual test dates, environment details, and execution status if you perform a separate retest.
+
