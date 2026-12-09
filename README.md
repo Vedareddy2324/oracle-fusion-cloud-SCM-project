@@ -121,6 +121,9 @@ The key business requirements include:
 The detailed capstone document contains the business scenario, implementation explanations and screenshots for the configurations and activities performed.
 
 **Documentation:** `Capstone_Project.docx`
+- [Configuration Guide](Configuration/Project_Configuration_Guide.md)
+- [Inventory Test Cases](Test_Cases/Inventory_Test_Cases.md)
+- [Capstone Project](Documentation/Capstone_Project.pdf)
 
 ## Learning Outcomes
 
