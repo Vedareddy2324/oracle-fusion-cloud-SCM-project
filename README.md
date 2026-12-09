@@ -1,165 +1,139 @@
-# oracle-fusion-cloud-SCM-project
-Oracle Fusion Cloud SCM Inventory Management implementation covering inventory operations, Min-Max Planning, OTBI analytics, automated alerts, and Application Composer customization.
-# Oracle Fusion Cloud SCM – Inventory Management & Analytics Implementation
+# Oracle Fusion Cloud SCM – Inventory Management & Analytics
+
+An implementation-based learning project demonstrating inventory management, inventory control, Min-Max Planning, OTBI analytics, automated alerts, and application customization using Oracle Fusion Cloud SCM.
 
 ## Project Overview
 
-This project demonstrates an implementation-based learning project using **Oracle Fusion Cloud Supply Chain Management (SCM)** for a simulated consumer products organization.
+This project simulates the implementation of Oracle Fusion Cloud SCM for a consumer products organization, XYZ Consumer Products Ltd.
 
-The project focuses on configuring inventory management processes, maintaining inventory control, implementing inventory planning, developing OTBI analytics, automating business monitoring, and extending the application using Application Composer and Groovy.
+The objective is to establish an inventory facility, manage inventory transactions, control stock movements, identify replenishment requirements, and improve business visibility through OTBI reports and Application Composer customizations.
 
 ## Business Scenario
 
-**XYZ Consumer Products Ltd.** is establishing a new inventory facility and wants to improve its inventory management and supply chain visibility using Oracle Fusion Cloud SCM.
+XYZ Consumer Products Ltd. wants to improve its inventory management processes and supply chain visibility.
 
-The business requires capabilities for:
+The key business requirements include:
 
-* Inventory receipts and issues
-* Inventory reservations
-* Inventory movements and transfers
-* Stock-level monitoring
-* Transaction control
-* Inventory replenishment
-* Sales order visibility
-* Automated monitoring of high-value orders
-* Application customization and process automation
+- Managing inventory receipts and issues.
+- Reserving inventory for business requirements.
+- Managing inventory movements and transfers.
+- Restricting unauthorized inventory transactions.
+- Maintaining appropriate stock levels.
+- Monitoring sales orders through reports and dashboards.
+- Automating high-value sales order notifications.
 
-## Objectives
+## Technologies & Oracle Fusion Areas
 
-* Configure the required Location, Business Unit, and Inventory Organization.
-* Perform inventory transactions and validate inventory updates.
-* Manage inventory reservations and movement requests.
-* Control inventory transactions using Material Status.
-* Configure Min-Max Planning at the subinventory level.
-* Develop OTBI analyses and interactive dashboards.
-* Configure automated monitoring for high-value sales orders.
-* Customize Fusion applications using Application Composer.
-* Implement business-process automation using Groovy.
-
-## Oracle Fusion SCM Areas
-
-* SCM Foundations
-* Inventory Management
-* Procurement
-* Order Management
-* OTBI / SCM Reporting & Analytics
-* Application Composer
-* Groovy Scripting
-* REST API Fundamentals
-* FBDI Fundamentals
-* Oracle Integration Cloud concepts
-* Extensibility
+- Oracle Fusion Cloud SCM
+- Inventory Management
+- Oracle Transactional Business Intelligence (OTBI)
+- Application Composer
+- Groovy
+- SCM Foundations
 
 ## Implementation Modules
 
-| Area                 | Implementation                                  |
-| -------------------- | ----------------------------------------------- |
+| Area | Implementation |
+|---|---|
 | Organizational Setup | Location, Business Unit, Inventory Organization |
-| Inventory            | Subinventory, Item, Transactions                |
-| Inventory Operations | Receipt, Issue, Reservation, Movement Request   |
-| Inventory Control    | Material Status, Subinventory Transfer          |
-| Planning             | Min-Max Planning                                |
-| Analytics            | OTBI Sales Order Analysis                       |
-| Automation           | OTBI Agent and Alerts                           |
-| Dashboard            | Interactive Sales Order Dashboard               |
-| Extensibility        | Application Composer                            |
-| Customization        | Dependent Choice Lists, Dynamic Links           |
-| Custom Objects       | Call Log                                        |
-| Automation           | Groovy Object Function and Action               |
-| Security             | Application Composer Role Permissions           |
+| Inventory Setup | Subinventory and Item creation |
+| Inventory Transactions | Miscellaneous Receipt and Issue |
+| Inventory Operations | Reservations and Movement Requests |
+| Inventory Control | Material Status and Subinventory Transfer |
+| Inventory Planning | Min-Max Planning at Subinventory Level |
+| Reporting | OTBI Sales Order Analysis |
+| Automation | OTBI Agents and PDF Email Alerts |
+| Dashboards | Interactive Sales Order Dashboard |
+| Extensibility | Dependent Choice Lists and Dynamic Links |
+| Custom Objects | Call Log Object and Custom Fields |
+| Groovy Automation | Automatic Call Log creation using Object Function and Action |
+| Security | Application Composer Role Permissions |
 
-## Key Implementation Work
+## Key Implementation Details
 
-### 1. Organizational Structure
-
-Configured the organizational foundation required for inventory management, including Location, Business Unit, and Inventory Organization.
+### 1. Organizational Setup
+- Created the required Location.
+- Configured the Business Unit.
+- Created the Inventory Organization and associated the required location.
 
 ### 2. Inventory Management
-
-Performed and validated:
-
-* Miscellaneous Receipt
-* Miscellaneous Issue
-* Inventory Reservation
-* Movement Request
-* Subinventory Transfer
+- Created a Subinventory and Item.
+- Performed Miscellaneous Issue and Receipt transactions.
+- Created and verified Inventory Reservations.
+- Created Movement Requests and generated Pick Slips.
 
 ### 3. Inventory Control
+- Created a Material Status.
+- Configured allowed and restricted transaction types.
+- Assigned the material status to a subinventory.
+- Tested the restricted transaction scenario.
 
-Configured Material Status to control permitted and restricted inventory transactions.
+### 4. Min-Max Planning
+- Defined minimum and maximum inventory quantities.
+- Executed Min-Max Planning at the subinventory level.
+- Reviewed planning results and replenishment requirements.
 
-### 4. Inventory Planning
-
-Configured Min-Max Planning at the subinventory level to identify replenishment requirements.
-
-### 5. OTBI Analytics
-
-Created Sales Order analyses using customer, order, business unit, location, status, and order amount information.
-
-Implemented filters, prompts, selection steps, sections, groups, and calculated items.
+### 5. OTBI Reporting & Analytics
+- Created Sales Order Customer and Order Overview analysis.
+- Applied filters and selection steps.
+- Used prompts, sections and calculated measures.
+- Created sales order organization analysis.
 
 ### 6. Automated Monitoring
+- Created a high-value sales order analysis.
+- Configured an OTBI Agent with a row-count condition.
+- Scheduled the Agent to run weekly on Friday.
+- Configured PDF-based email alerts.
 
-Configured an OTBI Agent to monitor high-value open sales orders and generate automated PDF-based notifications.
+### 7. Interactive Dashboard
+- Applied conditional formatting.
+- Created a bar graph using Order and Status Code.
+- Configured Master-Detail interaction.
+- Combined multiple analyses into a dashboard.
 
-### 7. Application Customization
+### 8. Application Composer
+- Created dependent choice lists.
+- Configured dependencies between Business Unit, Department and Location.
+- Created a dynamic link using starting and ending locations.
+- Created a custom Call Log object with fields and page layouts.
+- Configured role permissions.
 
-Used Application Composer to configure:
+### 9. Groovy Automation
+- Created an object function to generate a Call Log.
+- Configured an application action to invoke the function.
+- Tested automatic Call Log creation from a Quality Issue.
 
-* Dependent Choice Lists
-* Dynamic Links
-* Custom Call Log Object
-* Custom Fields
-* Layouts
-* Actions
-* Security
+## Project Workflow
 
-### 8. Groovy Automation
+1. Organizational Setup
+2. Inventory Configuration
+3. Inventory Transactions
+4. Inventory Control
+5. Min-Max Planning
+6. OTBI Analysis
+7. Interactive Dashboard
+8. Automated Alerts
+9. Application Composer
+10. Groovy Automation
 
-Implemented Groovy-based automation to create a Call Log from a Quality Issue using an object function and application action.
+## Project Documentation
 
-## Project Flow
+The detailed capstone document contains the business scenario, implementation explanations and screenshots for the configurations and activities performed.
 
-```text
-Organizational Setup
-        ↓
-Inventory Configuration
-        ↓
-Inventory Transactions
-        ↓
-Inventory Control
-        ↓
-Min-Max Planning
-        ↓
-OTBI Analysis
-        ↓
-Dashboard
-        ↓
-Automated Alerts
-        ↓
-Application Composer
-        ↓
-Groovy Automation
-```
+**Documentation:** `Capstone_Project.docx`
 
-## Tools & Technologies
+## Learning Outcomes
 
-**Oracle:** Oracle Fusion Cloud SCM, Inventory Management, OTBI, Application Composer
-
-**Technical:** Groovy, REST API, FBDI, Oracle Integration Cloud concepts
-
-**Data & Programming:** SQL, Python, MySQL
-
-## Project Outcome
-
-The project demonstrates how Oracle Fusion Cloud SCM can be configured to support inventory operations, inventory control, replenishment planning, supply chain analytics, automated monitoring, and application extensibility within a single business scenario.
-
-## Documentation
-
-Detailed configuration notes, screenshots, and implementation documentation are maintained in the repository.
+- Understanding Oracle Fusion SCM Inventory Management processes.
+- Performing and validating inventory transactions.
+- Understanding inventory controls and replenishment planning.
+- Creating OTBI analyses, dashboards and Agents.
+- Customizing Oracle Fusion applications using Application Composer.
+- Understanding Groovy-based business process automation.
 
 ## Author
 
-**Veda Reddy**
-
+**Veda Reddy**  
 B.Tech – Computer Science and Engineering
+
+GitHub: https://github.com/Vedareddy2324
